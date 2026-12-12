@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@stylistic/eslint-plugin": "^6.0.1",
+    "@stylistic/eslint-plugin": "^6.1.0",
     "@types/chrome": "^0.0.326",
     "@types/node": "^26.6.11",
     "camelcase-keys": "^10.0.3",
@@ -23,13 +23,13 @@
     "esbuild": "^0.28.2",
     "eslint": "^10.16.0",
     "eslint-config-flat-gitignore": "^2.4.0",
-    "eslint-import-resolver-typescript": "^4.4.5",
+    "eslint-import-resolver-typescript": "^4.4.6",
     "eslint-plugin-import": "^2.32.0",
     "globals": "^17.15.0",
     "snakecase-keys": "^9.0.2",
     "tsc-watch": "^7.2.1",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.74.0"
+    "typescript-eslint": "^8.75.0"
   },
   "packageManager": "yarn@4.19.0"
 }
