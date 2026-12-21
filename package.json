@@ -19,7 +19,7 @@
     "@types/chrome": "^0.0.326",
     "@types/node": "^26.6.11",
     "camelcase-keys": "^10.0.3",
-    "chokidar": "^6.0.0",
+    "chokidar": "^6.0.1",
     "esbuild": "^0.28.2",
     "eslint": "^10.16.0",
     "eslint-config-flat-gitignore": "^2.4.0",
