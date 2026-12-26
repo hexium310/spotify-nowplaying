@@ -829,7 +829,7 @@ __metadata:
     eslint-import-resolver-typescript: "npm:^4.4.6"
     eslint-plugin-import: "npm:^2.32.0"
     globals: "npm:^17.15.0"
-    snakecase-keys: "npm:^9.0.2"
+    snakecase-keys: "npm:^9.0.3"
     tsc-watch: "npm:^7.2.1"
     typescript: "npm:^6.0.3"
     typescript-eslint: "npm:^8.76.0"
@@ -2861,10 +2861,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"map-obj@npm:^5.0.2":
-  version: 5.0.2
-  resolution: "map-obj@npm:5.0.2"
-  checksum: 10c0/033f56d93ba08bb389be421819119765bb722ab9742a97b68688fde0d6d4dcbf79a665da9ee3273aef3987e0eb2ba6dab8dcd4ee883163b4a77b4d64e50d63c9
+"map-obj@npm:^7.0.0":
+  version: 7.0.0
+  resolution: "map-obj@npm:7.0.0"
+  checksum: 10c0/6df424954302ecfbb21d6db65a3c59311ead6d7bff9834ab15ee1495cb4f0297eef80fab27ad0af2fd93a14e93189588449fcd8a422d152ab2424d0bc9a2e436
   languageName: node
   linkType: hard
 
@@ -3494,14 +3494,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"snakecase-keys@npm:^9.0.2":
-  version: 9.0.2
-  resolution: "snakecase-keys@npm:9.0.2"
+"snakecase-keys@npm:^9.0.3":
+  version: 9.1.0
+  resolution: "snakecase-keys@npm:9.1.0"
   dependencies:
     change-case: "npm:^5.4.4"
-    map-obj: "npm:^5.0.2"
-    type-fest: "npm:^4.15.0"
-  checksum: 10c0/1e2ea95d8d005501eca0f36e4da7e7fdce699a4a5f4af9561a9506c645b78071c28602957a09b0e44cd7d0532da6700f70a6eaf3c5edf851b3ee4b2443fba145
+    map-obj: "npm:^7.0.0"
+    type-fest: "npm:^6.0.3"
+  checksum: 10c0/a9eff9b0615535f4a77ad12cae02575bd2839eb9abc6c14cd8cb7b114211686eca44be9021fd897010022c75a2783e4b59bcf09b5f51733f2290cec840a05c9d
   languageName: node
   linkType: hard
 
@@ -3724,19 +3724,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"type-fest@npm:^4.15.0":
-  version: 4.18.3
-  resolution: "type-fest@npm:4.18.3"
-  checksum: 10c0/5d51a679a86548e8c35008f09dc8f9f8fdb0fcc79c30d116c9e6c5459a450db28a7e6e6887e6a8a6a560d2cde3757347a5984c18b871de6e739a63991ce2d8d9
-  languageName: node
-  linkType: hard
-
 "type-fest@npm:^5.4.1":
   version: 5.4.2
   resolution: "type-fest@npm:5.4.2"
   dependencies:
     tagged-tag: "npm:^1.0.0"
   checksum: 10c0/1e3aae1bebce316f2eedc8cbd2df0b89f94c6d27a269da587ad69b70e1d239d02bc94b10c27de4670c60464813b650476209cfbbaabdd1020ff88a85844b00be
+  languageName: node
+  linkType: hard
+
+"type-fest@npm:^6.0.3":
+  version: 6.0.3
+  resolution: "type-fest@npm:6.0.3"
+  dependencies:
+    tagged-tag: "npm:^1.0.0"
+  checksum: 10c0/f02b2cf35ac3ed1ad23cb567d24da4275a30500dd47ceb84c529392834f5dfa84b75926b8db73a7f9e929335a16c5c65c27a0dce2c1ed9c331af4e265f0259b2
   languageName: node
   linkType: hard
 
